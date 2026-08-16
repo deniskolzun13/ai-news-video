@@ -1,0 +1,19 @@
+# Секреты и настройки
+.env
+credentials.json
+token.json
+
+# Виртуальное окружение
+venv/
+__pycache__/
+*.pyc
+
+# Данные и результаты
+data/
+output/
+logs/
+
+# Модели и фоны
+assets/piper/*.onnx
+assets/piper/*.json
+assets/backgrounds/*.mp4
